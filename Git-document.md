@@ -24,7 +24,7 @@ http://git-scm.com/download/
 
 
 ## Git常用命令
-复制				: git clone git@172.16.40.88:edu/dledu_backend.git
+复制				: git clone git@172.16.40.88:edu/dledu_backend.git  
 查看分支			: git branch
 查看修改			: git status
 创建分支并使用该分支: git checkout -b shuhaowong (git checkout -b dev origin/dev 创建远程分支dev到本地dev)
