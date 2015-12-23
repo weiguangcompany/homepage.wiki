@@ -23,3 +23,7 @@ http://www.tuicool.com/articles/AzIRviR
 
 use strict : JavaScript严谨模式 (http://ourjs.com/detail/52f572bf4534c0d806000024)
 ***
+
+
+## Grunt
+command : jshint
