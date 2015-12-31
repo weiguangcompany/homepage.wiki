@@ -63,3 +63,12 @@ http://git-scm.com/download/
 http://www.ruanyifeng.com/blog/2012/07/git.html
 git merge --no-ff develop 使用--no-ff参数后，会执行正常合并，在Master分支上生成一个新节点。
 https://sandofsky.com/blog/git-workflow.html
+
+# 1 修改上次push的commit注释
+$ git commit --amend -m ”YOUR-NEW-COMMIT-MESSAGE”  
+$ git push <remote> <branch> --force  
+# 2 提交之前撤销git add
+$ git reset <文件名>  
+$ git reset  
+# 3 撤销最近一次代码提交
+$ git reset --soft HEAD~1 
